@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { useCarbonFootprint } from "react-carbon-footprint";
+import { useCarbonFootprint } from "../../hooks/useCarbonFootprint";
 import { Leaf, ChevronUp, ChevronDown } from "lucide-react";
 
 const CarbonFootprintDisplay = () => {
