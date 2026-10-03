@@ -1,13 +1,11 @@
 import { useState, useEffect, useMemo } from "react";
 import { co2 } from "@tgwf/co2";
 
-/**
+/*
  * Custom React hook to monitor network activity and calculate estimated CO2 emissions
- * based on the Sustainable Web Design (SWD) model from CO2.js (@tgwf/co2).
- *
- * Replaces the buggy 'react-carbon-footprint' wrapper so there are ZERO React 19
- * peer-dependency conflicts or bundler import errors on other machines.
+  based on the Sustainable Web Design (SWD) model from CO2.js (@tgwf/co2).
  */
+
 export function useCarbonFootprint() {
   const [bytesTransferred, setBytesTransferred] = useState(0);
 
