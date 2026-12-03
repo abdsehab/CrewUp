@@ -10,19 +10,32 @@ lerna-debug.log*
 node_modules
 dist
 dist-ssr
+build
+coverage
+.vite
+.eslintcache
 *.local
 
-# Editor directories and files
+# Editor and OS files
 .vscode/*
 !.vscode/extensions.json
 .idea
 .DS_Store
+Thumbs.db
 *.suo
 *.ntvs*
 *.njsproj
 *.sln
 *.sw?
 
+# Environment, secrets, keys, and local databases
 .env
 .env.*
 !.env.example
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+*.sqlite
+*.db
