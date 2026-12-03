@@ -1,0 +1,85 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build & bundle outputs
+dist/
+dist-ssr/
+build/
+.vite/
+
+# Version control
+.git/
+
+# Lockfiles
+package-lock.json
+**/package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Environment & secrets
+.env
+.env.*
+**/.env
+**/.env.*
+!**/.env.example
+
+# Media & static asset directories in this repo
+img/
+src/assets/
+
+# Media, font, and binary asset extensions
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.svg
+*.ico
+*.bmp
+*.tiff
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.mp3
+*.wav
+*.ogg
+*.woff
+*.woff2
+*.ttf
+*.otf
+*.eot
+*.pdf
+*.zip
+*.tar
+*.gz
+
+# Large data / dataset files (keep package.json files readable)
+*.csv
+*.tsv
+*.ndjson
+*.jsonl
+*.geojson
+*.parquet
+*.sql
+*.sqlite
+*.db
+datasets/
+**/*.seed.json
+**/*.mock.json
+**/*.data.json
+src/data/*.json
+
+# Logs, caches & editor/OS files
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
